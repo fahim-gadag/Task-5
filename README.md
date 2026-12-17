@@ -12,7 +12,7 @@ I used Pandas and NumPy for data handling and analysis, and Matplotlib and Seabo
 - Loaded and explored the Titanic dataset.
 - Checked the dataset structure, data types, and missing values.
 - Performed basic data cleaning and handled missing data.
-- Used statistical methods to understand numerical and categorical features.
+- Used statistical methods to understand numerical and categorical features.        
 - Created histograms and boxplots to study data distributions.
 - Used scatterplots and pairplots to explore relationships between variables.
 - Created a correlation heatmap to understand feature relationships.
